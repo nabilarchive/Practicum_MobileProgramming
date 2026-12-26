@@ -20,4 +20,4 @@
 | 12 | 22-10-2026 | 08 |	Ujian Tengah Seemester | [UTS](https://github.com/nabilarchive/Practicum-Mobile-Programming/blob/main/240605110251_Dwi%20Zahra%20Nabilah%20Hadi_UTS.pdf) | [Program](#) |
 | 13 | 29-10-2026 | 09 | 	Akses Lokasi dengan GPS di Flutter | [Modul 12](https://github.com/nabilarchive/Practicum-Mobile-Programming/blob/main/240605110251_Dwi%20Zahra%20Nabilah%20Hadi_Modul%2012.pdf) | [Program](#) |
 | 14 | 04-09-2026 | 10 | 	Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://github.com/nabilarchive/Practicum-Mobile-Programming/blob/main/240605110251_Dwi%20Zahra%20Nabilah%20Hadi_Modul%2013.pdf) | [Program](#) |
-| 15 |  | 11 |	Ujian akhir Semester | [UAS]() | [Program](#) |
+| 15 |  | 11 |	Ujian akhir Semester | [UAS]() | [Program](https://github.com/nabilarchive/uas-mobile-programming-praktikum) |
